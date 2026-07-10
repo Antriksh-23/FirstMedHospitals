@@ -22,7 +22,7 @@ const Home = () => {
       <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/@fs/C:/Users/antri/.gemini/antigravity-ide/brain/dfba1969-264c-4951-8a62-9fcef922df44/firstmed_hospital_exterior_1783584438098.png" 
+            src="/images/firstmed_hospital_exterior.png" 
             alt="FirstMed Hospital Building" 
             className="w-full h-full object-cover object-center lg:object-right"
           />
@@ -93,7 +93,7 @@ const Home = () => {
             >
               <div className="absolute -inset-4 bg-primary/10 rounded-3xl transform rotate-3" />
               <img 
-                src="/@fs/C:/Users/antri/.gemini/antigravity-ide/brain/dfba1969-264c-4951-8a62-9fcef922df44/doctor_team_1783585080862.png" 
+                src="/images/doctor_team.png" 
                 alt="FirstMed Expert Medical Team" 
                 className="relative rounded-3xl shadow-card object-cover h-64 sm:h-80 md:h-[450px] w-full"
               />
