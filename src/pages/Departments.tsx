@@ -2,10 +2,10 @@ import { useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import { CheckCircle2 } from 'lucide-react';
 import PageWrapper from '../components/layout/PageWrapper';
 import { Button } from '../components/ui/Button';
-import { Card, CardContent } from '../components/ui/Card';
+import { Card } from '../components/ui/Card';
 import { departments } from '../data/mockData';
 import { DynamicIcon } from '../components/ui/Icon';
 
@@ -57,7 +57,7 @@ const Departments = () => {
       {/* Departments List */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
-          {departments.map((dept, index) => (
+          {departments.map((dept) => (
             <motion.div
               id={dept.id}
               key={dept.id}

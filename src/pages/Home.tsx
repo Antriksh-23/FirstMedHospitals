@@ -1,16 +1,15 @@
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
-import { ArrowRight, Activity, Users, Star, Clock } from 'lucide-react';
+import { ArrowRight, Activity, Users, Clock } from 'lucide-react';
 import PageWrapper from '../components/layout/PageWrapper';
 import { Button } from '../components/ui/Button';
 import { Card, CardContent } from '../components/ui/Card';
-import { departments, doctors, statistics, testimonials } from '../data/mockData';
+import { departments, statistics } from '../data/mockData';
 import { DynamicIcon } from '../components/ui/Icon';
 
 const Home = () => {
   const featuredDepartments = departments.slice(0, 4);
-  const featuredDoctors = doctors.slice(0, 4);
 
   return (
     <PageWrapper>

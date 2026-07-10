@@ -8,7 +8,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/Card'
 import { Button } from '../components/ui/Button';
 import { Input } from '../components/ui/Input';
 import { Select } from '../components/ui/Select';
-import { Activity, Users, Calendar as CalendarIcon, CheckCircle, XCircle, Clock } from 'lucide-react';
+import { Activity, Calendar as CalendarIcon, CheckCircle, Clock } from 'lucide-react';
 import { departments, doctors } from '../data/mockData';
 
 interface Booking {
